@@ -46,4 +46,4 @@ Some accessibility issues may not yet be known or resolved, and some may be caus
 
 ## Feedback and improvements
 
-To suggest improvements to this document or our accessibility practices, open an issue or pull request. To report an accessibility issue, see [Reporting accessibility issues](#reporting-accessibility-issues).
+To suggest improvements to this document or our accessibility practices, open an issue or pull request.
