@@ -1,95 +1,70 @@
 # Accessibility
 
-<!--
-Include a brief statement describing why accessibility matters to your
-project, who should be able to use and contribute to it, and what this
-document covers, such as your accessibility commitments, contributor
-expectations, and issue-reporting process.
-
-Write for people who may read this after encountering a barrier. Use plain
-language and describe user experiences rather than relying on legal
-language, technical jargon, or standards codes.
--->
+We want everyone to be able to use and contribute to our projects, including
+people with disabilities and people who use assistive technology. This document
+describes our approach to accessibility, what we expect from contributors, and
+how to report accessibility issues.
 
 ## Priorities
 
-<!--
-Describe the outcomes the project prioritizes and how it works toward them.
-If you name a WCAG level as an accessibility target, make clear that it is
-an aspirational goal rather than a verified conformance claim. Only claim
-conformance after an evaluation, and identify the evaluated scope, date,
-method, and evaluator. Also describe the areas you prioritize, such as
-keyboard, screen reader, content, or language support.
--->
+We consider accessibility as part of building and maintaining our projects.
+Where applicable, we work toward:
+
+* Supporting the input methods and assistive technology available on each
+  platform
+* Presenting content that does not rely on color, sound, or motion alone
+* Respecting the accessibility settings people have chosen on their device
+* Writing documentation in plain language with a clear structure
+
+These are goals, not a claim of conformance with any accessibility standard.
 
 ## Contributor expectations
 
-<!--
-Describe the accessibility guardrails that apply to contributions,
-including relevant testing, documentation, and continuous integration
-checks. Name specific tools only when the project uses them, and explain
-what evidence contributors should include with user-facing changes.
--->
+Contributors are expected to keep accessibility in mind when making changes
+that affect how people use a project. This includes:
+
+* Avoiding new barriers and not removing existing accessibility features
+* Testing changes in the ways they are able to
+* Describing any accessibility impact in their pull request
 
 ## Reporting accessibility issues
 
-<!--
-Provide a direct, accessible way to report a barrier or request help.
-Invite useful context such as the affected task, URL, observed behavior,
-browser, operating system, and assistive technology. Make screenshots or
-recordings optional and do not require disability disclosure.
--->
+To report an accessibility issue, [open an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) in the affected repository.
+Include what you were trying to do, what happened instead, and your device,
+operating system, and any assistive technology you use, if relevant.
+
+Screenshots and recordings are optional. You are never required to disclose a
+disability or other personal information.
 
 ### Severity
 
-<!--
-If your project uses severity levels, define them and give practical
-examples based on how strongly a barrier affects a user's ability to
-complete a task. Keep labels consistent with your issue template and
-resolution targets if those processes exist. Maintainers can assign or
-confirm severity during triage; reporters do not need to.
--->
+Severity is based on how much an issue affects someone's ability to use the
+project. Issues that block a task entirely are more severe than issues that
+have a workaround. Reporters are not required to assign a severity.
 
 ### How we respond
 
-<!--
-Explain what reporters can expect after submitting an accessibility issue,
-including acknowledgement, status updates, workarounds, expected timelines,
-and opportunities to verify a fix. Use commitments your project can
-consistently uphold.
--->
+All accessibility issues will be reviewed. Response times and triage processes
+vary by project.
 
 ## Ownership and maintenance
 
-<!--
-Identify the team, role, or maintainer responsible for accessibility and
-describe their responsibilities to the project. Include the review cadence
-and how ownership transfers when responsibilities change.
--->
+Project maintainers are responsible for accessibility, including reviewing
+accessibility issues and contributions and keeping this document up to date.
 
 ## Supported environments
 
-<!--
-List the platforms, devices, browsers, input methods, and assistive
-technologies the project supports or has tested. Include versions where
-useful, note partial support, and avoid implying support for combinations
-that have not been evaluated.
--->
+Supported platforms vary by project. Accessibility support depends on what
+each platform provides, and no support is provided for untested combinations.
 
 ## Known limitations
 
-<!--
-Describe known barriers in terms of the affected user experience, such as
-"videos do not have captions," rather than standards codes. Include
-available workarounds or equivalent access and link to tracked issues. If
-no limitations are currently documented, describe what has been tested
-instead of claiming that no barriers exist.
--->
+Some accessibility issues may not yet be known or resolved, and some may be
+caused by platforms or third-party tools a project depends on. Known issues
+are tracked in each project's repository.
 
 ## Feedback and improvements
 
-<!--
-Explain how users and contributors can suggest improvements to this
-statement or the project's accessibility practices. Direct active
-accessibility barriers to the reporting process above.
--->
+To suggest improvements to this document or our accessibility practices, open
+an issue or pull request. To report an accessibility issue, see
+[Reporting accessibility issues](#reporting-accessibility-issues).
